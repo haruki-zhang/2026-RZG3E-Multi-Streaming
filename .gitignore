@@ -1,0 +1,5 @@
+# Large binaries: media files and Yocto images
+*.mp4
+*.wic.gz
+*.wic.bmap
+artifacts/
